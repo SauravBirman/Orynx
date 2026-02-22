@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* Mossy Hollow palette variables (from design) */
+  /* --mossy-1: primary green, --mossy-2: muted, --mossy-3: light, --mossy-4: deep */
+}
+
+:root {
+  --mossy-1: #636B2F; /* primary */
+  --mossy-2: #BAC095; /* muted */
+  --mossy-3: #D4DE95; /* light */
+  --mossy-4: #3D4127; /* dark */
+  --mossy-fg: #ffffff; /* default foreground */
+}
+
+body {
+  background-color: var(--mossy-4);
+  color: var(--mossy-fg);
+  font-family: Inter, sans-serif;
+}

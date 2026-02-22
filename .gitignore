@@ -1,0 +1,117 @@
+# Root .gitignore for Healthcare System monorepo
+
+# -----------------
+# OS / Editor
+# -----------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Emacs
+*~
+
+# -----------------
+# Java / Maven
+# -----------------
+**/target/
+**/target/**
+**/build/
+*.class
+*.war
+*.jar
+*.log
+
+# Maven wrapper jar (may be tracked intentionally) - usually safe to ignore build wrapper outputs
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# -----------------
+# Node / Frontend
+# -----------------
+**/node_modules/
+**/dist/
+**/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / TypeScript
+*.tsbuildinfo
+
+# -----------------
+# Environment / Secrets
+# -----------------
+.env
+**/.env
+.env.local
+.env.*.local
+secrets.properties
+application.properties
+application-*.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.crt
+
+# -----------------
+# Logs, coverage
+# -----------------
+coverage/
+.nyc_output/
+reports/
+*.log
+
+# -----------------
+# OS generated files
+# -----------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -----------------
+# Misc
+# -----------------
+.DS_Store
+*.orig
+*.backup
+
+# -----------------
+# IDE config at project level
+# -----------------
+/.classpath
+/.project
+/.settings/
+
+# -----------------
+# Ignore local build artifacts in subprojects
+# -----------------
+Backend/system/target/
+Backend/context
+HealthCareSystem/Backend/system/target/
+frontend/node_modules/
+frontend/dist/
+
+# Prevent accidentally committing large files
+*.zip
+*.tar.gz
+*.tgz
+*.bak
+*.old
